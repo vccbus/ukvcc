@@ -120,7 +120,7 @@
 
 **7x24小时快速注册 · 无需KYC免实名认证 · 保护用户隐私安全**
 
-👉 **[立即注册](https://www.hlcard.net/register?code=FC096115)**
+👉 **[立即注册](https://dashboard.kakapayment.com/register?invitationCode=668463)**
 
 ---
 
