@@ -17,7 +17,7 @@
 
 ![英国虚拟信用卡](buvei-card.jpg)
 
-## 如何注册开户？
+## 如何注册开户并创建英国虚拟卡呢？
 
 **[进入Buvei虚拟卡平台](https://app.buvei.com/signup/bv_nh5juq)**，注册账户，然后在Wallet钱包页面用加密货币充值，然后开卡就行了，跟其他虚拟卡平台使用起来没什么太大区别，一看就懂。我在这个平台已经充值消费好多钱了，还是比较稳定靠谱的。
 
@@ -28,7 +28,7 @@
 ![英国虚拟信用卡消费](buvei-transaction.jpg)
 
 
-## 应用场景汇总
+## 英国虚拟信用卡的一些应用场景汇总
 
 - 支付广告费：支持Facebook Ads、Twitter Ads、Google Ads、Amazon、TikTok Ads等广告费付费。尤其在支付Facebook Ads广告费方面久经考验，付款成功率极高！
 - 会员订阅：支持订阅OpenAI、Claude、Cursor、Apple、Gemini、Midjourney等各种人工智能AI会员
